@@ -1,0 +1,15 @@
+[0;1;32m●[0m redis-server.service - Advanced key-value store
+     Loaded: loaded (/lib/systemd/system/redis-server.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Wed 2026-02-18 16:34:27 MSK; 6min ago
+       Docs: http://redis.io/documentation,
+             man:redis-server(1)
+   Main PID: 74791 (redis-server)
+     Status: "Ready to accept connections"
+      Tasks: 5 (limit: 2121)
+     Memory: 2.8M
+        CPU: 727ms
+     CGroup: /system.slice/redis-server.service
+             └─74791 "/usr/bin/redis-server 127.0.0.1:6379" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+
+Feb 18 16:34:27 vm688243 systemd[1]: Starting Advanced key-value store...
+Feb 18 16:34:27 vm688243 systemd[1]: Started Advanced key-value store.

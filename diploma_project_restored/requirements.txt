@@ -1,0 +1,6 @@
+flask
+requests
+python-slugify
+jinja2
+gunicorn
+python-dotenv

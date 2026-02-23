@@ -1,0 +1,18 @@
+[0;1;32m●[0m rq-worker.service - RQ Worker for Diploma Generator
+     Loaded: loaded (/etc/systemd/system/rq-worker.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Wed 2026-02-18 18:54:23 MSK; 1min 9s ago
+   Main PID: 79381 (rq)
+      Tasks: 3 (limit: 2121)
+     Memory: 93.4M
+        CPU: 1.395s
+     CGroup: /system.slice/rq-worker.service
+             ├─79381 /root/diploma_project/venv/bin/python3 /root/diploma_project/venv/bin/rq worker generate_pages --url redis://localhost:6379/0
+             └─79406 /root/diploma_project/venv/bin/python3 /root/diploma_project/venv/bin/rq worker generate_pages --url redis://localhost:6379/0
+
+Feb 18 18:54:23 vm688243 systemd[1]: Stopped RQ Worker for Diploma Generator.
+Feb 18 18:54:23 vm688243 systemd[1]: Started RQ Worker for Diploma Generator.
+Feb 18 18:54:23 vm688243 rq[79381]: 18:54:23 Worker 52a70e7a05ef4f679abb1a339d67d15f: started with PID 79381, version 2.6.1
+Feb 18 18:54:23 vm688243 rq[79381]: 18:54:23 Worker 52a70e7a05ef4f679abb1a339d67d15f: subscribing to channel rq:pubsub:52a70e7a05ef4f679abb1a339d67d15f
+Feb 18 18:54:23 vm688243 rq[79381]: 18:54:23 *** Listening on generate_pages...
+Feb 18 18:54:23 vm688243 rq[79381]: 18:54:23 Worker 52a70e7a05ef4f679abb1a339d67d15f: cleaning registries for queue: generate_pages
+Feb 18 18:54:48 vm688243 rq[79381]: 18:54:48 generate_pages: tasks.generate_pages_task([{'topic': 'Проектирование автоматизированной системы рекламного агентства...., 1) (f0b1080d-f8e3-44da-9df7-0394ad8247cd)
